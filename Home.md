@@ -15,3 +15,5 @@ run with the parameters:
 imagemorph  0.9 9 < in.ppm > out.ppm
 
 Note that the word is still legible. The ink trace has a tremor-like appearance which hopefully covers natural handwriting variation. Note that imagemorph is not sufficient for data augmentation. We use additional shear (slant) randomization and random ink thickness using ink dilation in a deep-learning training session.
+
+Lambert Schomaker (lrb_schomaker @ gmail.com)
