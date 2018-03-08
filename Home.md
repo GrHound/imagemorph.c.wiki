@@ -1,6 +1,6 @@
 Welcome to the imagemorph.c wiki!
 
-Note: the program can only handle .ppm P6 (raw rgb). It is not a bug but a feature: it prevents dependency hell with image-format libraries.
+Note: the program can only handle .ppm P6 (raw rgb). It is not a bug but a feature: it prevents dependency hell with image-format libraries in embedded and high-performance platforms.
 
 This is a handwritten input word image from the Monk/KdK collection, the Dutch city name Zwolle.
 ![Sample input](https://github.com/GrHound/imagemorph.c/blob/master/sample-input.png)
